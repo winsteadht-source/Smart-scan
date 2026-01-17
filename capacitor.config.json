@@ -1,0 +1,13 @@
+
+{
+  "appId": "com.smartscan.inventory",
+  "appName": "Smart Scan",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "iosScheme": "ionic"
+  },
+  "ios": {
+    "contentInset": "always"
+  }
+}

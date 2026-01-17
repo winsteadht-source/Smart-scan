@@ -1,0 +1,10 @@
+{
+  "name": "Smart Scan",
+  "description": "Visual Inventory System",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "ios": {
+    "NSCameraUsageDescription": "Smart Scan uses the camera to visually identify and count inventory items to provide a zero-entry experience."
+  }
+}
